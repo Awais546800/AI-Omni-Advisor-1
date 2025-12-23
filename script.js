@@ -5,7 +5,7 @@ let imagebtn=document.querySelector("#image")
 let image=document.querySelector("#image img")
 let imageinput=document.querySelector("#image input")
 
-const Api_Url= "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=AIzaSyA0VwXdAab78mxhe-EvGWft08WjXHad8yk"
+const Api_Url= "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=AIzaSyDlQYVhMSKAk5kHA7HAHbnUWt8T2G1q6Hk   "
 let user={
     message:null,
     file:{
@@ -113,4 +113,5 @@ imageinput.addEventListener("change",()=>{
 
 imagebtn.addEventListener("click",()=>{
     imagebtn.querySelector("input").click()
+
 })
